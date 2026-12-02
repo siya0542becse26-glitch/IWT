@@ -1,0 +1,136 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Registration</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: lavender;
+            text-align: center;
+            padding: 30px;
+        }
+
+        .card {
+            background: white;
+            width: 320px;
+            margin: auto;
+            padding: 25px;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px gray;
+        }
+
+        h1 {
+            color: darkblue;
+        }
+
+        /* 1. BEFORE */
+        h1::before {
+            content: "★ ";
+            color: orange;
+        }
+
+        /* 2. AFTER */
+        h1::after {
+            content: " ★";
+            color: orange;
+        }
+
+        /* 3. FIRST LETTER */
+        .description::first-letter {
+            color: red;
+            font-size: 35px;
+            font-weight: bold;
+        }
+
+        /* 4. FIRST LINE */
+        .description::first-line {
+            color: purple;
+            font-weight: bold;
+        }
+
+        /* 5. SELECTION */
+        ::selection {
+            background: yellow;
+            color: black;
+        }
+
+        /* 6. MARKER */
+        li::marker {
+            color: red;
+            font-size: 22px;
+        }
+
+        /* 7. PLACEHOLDER */
+        input::placeholder {
+            color: blue;
+            font-style: italic;
+        }
+
+        input {
+            padding: 10px;
+            margin: 8px;
+            border: 2px solid lightblue;
+            border-radius: 5px;
+        }
+
+        button {
+            background: darkblue;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: orange;
+        }
+
+        /* BONUS DECORATION */
+        h2::after {
+            content: "";
+            display: block;
+            background: orange;
+            height: 3px;
+            width: 60px;
+            margin: 5px auto;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <div class="card">
+
+        <h1>Registration</h1>
+
+        <h2>Student Details</h2>
+
+        <p class="description">
+            Welcome to our student registration portal.
+            Fill in your details below.
+        </p>
+
+        <input type="text" placeholder="Enter your name">
+        <br>
+
+        <input type="email" placeholder="Enter your email">
+        <br>
+
+        <h3>Choose Your Skills</h3>
+
+        <ul>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+        </ul>
+
+        <button>Register Now</button>
+
+    </div>
+
+</body>
+</html>
