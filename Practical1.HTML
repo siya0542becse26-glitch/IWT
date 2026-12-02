@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tables</title>
+
+    <style>
+        table {
+            border-collapse: separate;
+            width: 60%;
+        }
+
+        table th, table td {
+            border: solid 3px;
+            padding: 8px;
+        }
+
+        .fx { border-color: orange; }
+        .gk { border-color: black; }
+        .ed { border-color: blue; }
+        .tr { border-color: aqua; }
+        .sa { border-color: silver; }
+        .wk { border-color: gold; }
+        .ch { border-color: red; }
+        .bk { border-color: navy; }
+        .op { border-color: green; }
+    </style>
+</head>
+
+<body>
+
+<table border="1" cellspacing="5">
+
+    <tr>
+        <th rowspan="2">Sr. No.</th>
+        <th colspan="4">Subjects</th>
+        <th rowspan="2">Average</th>
+        <th rowspan="2">Grade</th>
+    </tr>
+
+    <tr>
+        <th class="fx">FCS</th>
+        <th class="gk">IWT</th>
+        <th class="ed">LAC</th>
+        <th class="tr">SPC</th>
+    </tr>
+
+    <tr>
+        <th class="sa">CAT-1</th>
+        <td class="fx">80</td>
+        <td class="gk">75</td>
+        <td class="ed">85</td>
+        <td class="tr">90</td>
+        <td class="sa">82.5</td>
+        <td class="wk">A</td>
+    </tr>
+
+    <tr>
+        <th class="ch">CAT-2</th>
+        <td class="fx">85</td>
+        <td class="gk">80</td>
+        <td class="ed">88</td>
+        <td class="tr">92</td>
+        <td class="sa">86.25</td>
+        <td class="wk">A</td>
+    </tr>
+
+    <tr>
+        <th class="bk">CAT-3</th>
+        <td class="fx">78</td>
+        <td class="gk">82</td>
+        <td class="ed">84</td>
+        <td class="tr">88</td>
+        <td class="sa">83</td>
+        <td class="wk">A</td>
+    </tr>
+
+    <tr>
+        <th class="op">CAT-4</th>
+        <td class="fx">90</td>
+        <td class="gk">85</td>
+        <td class="ed">91</td>
+        <td class="tr">89</td>
+        <td class="sa">88.75</td>
+        <td class="wk">A</td>
+    </tr>
+
+</table>
+
+<footer>Results</footer>
+
+</body>
+</html>
