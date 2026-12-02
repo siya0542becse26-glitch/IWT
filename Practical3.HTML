@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <link rel="stylesheet" href="stylesheet.css">
+    <title>Admission Enquiry Form</title>
+    <link rel="icon" type="image/png" href="logo.png">
+</head>
+<body>
+    <form action="/submit" method="post">
+    <label for="username">Enter User Name</label>
+    <input type="text" name="username"><br><br>
+    <label for="passkey">Enter Password</label>
+    <input type="password" name="passkey"><br><br>
+
+<fieldset>
+    <legend>Select Gender</legend>
+Male<input type="radio" name="gender">
+Female<input type="radio" name="gender">
+Transgender<input type="radio" name="gender"><br>
+</fieldset>
+<select>
+    <optgroup label="left_section">
+    <option>A</option>
+    <option>B</option>
+    </optgroup>
+    <optgroup label="right_section">
+    <option>C</option>
+    <option>D</option>
+    </optgroup>
+</select><br>
+<textarea rows="7" cols="54" style="resize:none;" disabled>User is not allowed to make changes into this file</textarea><br><br>
+<input type="number" value="50">
+<input type="hidden"></input><br>
+<label for="file">Upload Your File</label>
+<input type="file" name="file"><br><br>
+   
+
+</form>
+</body>
+</html>
