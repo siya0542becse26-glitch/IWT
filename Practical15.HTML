@@ -1,0 +1,147 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Profile</title>
+
+    <style>
+        /* Element Selector */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: lightblue;
+            color: black;
+        }
+
+        /* Class Selector */
+        .profile {
+            background-color: white;
+            padding: 20px;
+            width: 350px;
+            margin: 50px auto;
+            border-radius: 10px;
+            text-align: center;
+            line-height: 1.6;
+        }
+
+        /* ID Selector */
+        #name {
+            color: blue;
+            font-size: 25px;
+        }
+
+        /* Attribute Selector */
+        input[type="email"] {
+            border: 2px solid blue;
+            padding: 8px;
+            border-radius: 5px;
+        }
+
+        /* Combined Selector */
+        .profile p {
+            color: darkgreen;
+            font-size: 16px;
+        }
+
+        /* Specificity Example */
+        p {
+            color: red;
+        }
+
+        /* Button Styling */
+        button {
+            background-color: blue;
+            color: white;
+            padding: 10px;
+            border: none;
+            border-radius: 5px;
+        }
+
+        /* 1. ::before */
+        h1::before {
+            content: "🎓 ";
+        }
+
+        /* 2. ::after */
+        #name::after {
+            content: " ★";
+            color: red;
+        }
+
+        /* 3. ::first-letter */
+        .profile p::first-letter {
+            color: blue;
+            font-size: 25px;
+            font-weight: bold;
+        }
+
+        /* 4. ::first-line */
+        .profile p::first-line {
+            color: purple;
+            font-weight: bold;
+        }
+
+        /* 5. ::selection */
+        ::selection {
+            background-color: orange;
+            color: white;
+        }
+
+        /* 6. ::marker */
+        li::marker {
+            color: red;
+            font-size: 20px;
+        }
+
+        /* 7. ::placeholder */
+        input::placeholder {
+            color: gray;
+            font-style: italic;
+        }
+
+        /* Bonus: Decoration using ::after */
+        h1::after {
+            content: "";
+            display: block;
+            width: 80px;
+            height: 3px;
+            background-color: orange;
+            margin: 5px auto;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <div class="profile">
+
+        <h1>Student Profile</h1>
+
+        <h2 id="name">Siya Kapur</h2>
+
+        <p>Course: B.Tech CSE</p>
+
+        <p>University: Chitkara University</p>
+
+        <p>Semester: 1st Semester</p>
+
+        <p>Email:</p>
+
+        <input type="email" placeholder="Enter your email">
+
+        <br><br>
+
+        <h3>My Favourite Fruits</h3>
+
+        <ul>
+            <li>Mango</li>
+            <li>Banana</li>
+            <li>Guava</li>
+        </ul>
+
+        <button>View Profile</button>
+
+    </div>
+
+</body>
+</html>
